@@ -1224,13 +1224,18 @@
    "seats_private": null,
    "seats_note": null,
    "subjects": [
-    "البكتريا",
-    "الفيروسات",
-    "الفطريات",
-    "الطفيليات",
-    "المناعة"
+    "Medical Bacteriology",
+    "Medical Virology",
+    "Immunity",
+    "Parasitology",
+    "Mycology"
    ],
-   "sources": [],
+   "sources": [
+    "Jawetz, Melnick & Adelberg's Medical Microbiology – Riedel et al.",
+    "Kuby Immunology – Punt et al.",
+    "Medical Parasitology – D.R. Arora",
+    "Medical Mycology – Dr. Azhar A. F. Ibrahim"
+   ],
    "courses": [
     {
      "name": "الكورس الأول – الأحياء المجهرية",
@@ -1247,6 +1252,12 @@
    "status": "معتمدة",
    "source_pages": [
     30
+   ],
+   "attachments": [
+    {
+     "image_url": "images/fallujah/fallujah-medicine-microbiology.jpg",
+     "title": "مواد الامتحان التنافسي لفرع الأحياء المجهرية – كلية الطب جامعة الفلوجة 2026–2027"
+    }
    ]
   },
   {
