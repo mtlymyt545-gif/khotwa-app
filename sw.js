@@ -1,4 +1,4 @@
-const CACHE = 'khotwa-v35';
+const CACHE = 'khotwa-v36';
 const ASSETS = ['./', 'index.html', 'styles.css', 'app.js', 'config.js',
   'manifest.webmanifest', 'data-seed.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',

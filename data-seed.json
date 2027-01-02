@@ -1354,11 +1354,11 @@
    "seats_private": null,
    "seats_note": null,
    "subjects": [
-    "البكتريا",
-    "الفيروسات",
-    "الفطريات",
-    "الطفيليات",
-    "المناعة"
+    "Basic Immunology",
+    "Medical Bacteriology",
+    "Medical Virology",
+    "Medical Parasitology",
+    "Medical Mycology"
    ],
    "sources": [],
    "courses": [
@@ -1377,6 +1377,16 @@
    "status": "معتمدة",
    "source_pages": [
     34
+   ],
+   "seats": {
+    "general": 4,
+    "private": 4
+   },
+   "attachments": [
+    {
+     "image_url": "images/karbala/karbala-medicine-microbiology.jpg",
+     "title": "مواد الامتحان التنافسي والخلفيات العلمية – كلية الطب جامعة كربلاء"
+    }
    ]
   },
   {
