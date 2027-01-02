@@ -938,14 +938,21 @@
    "seats_private": 4,
    "seats_note": "عدد المقاعد: عام 4، خاص 4",
    "subjects": [
-    "البكتريا",
-    "الفيروسات",
-    "الأحياء الجزيئي",
-    "الفطريات",
-    "وراثة ميكروبية",
-    "المناعة"
+    "Bacteriology",
+    "Virology",
+    "Mycology",
+    "Microbial Genetics",
+    "Molecular Biology",
+    "Immunology"
    ],
-   "sources": [],
+   "sources": [
+    "Medical Microbiology – Jawetz, Melnick & Adelberg (chapters 9, 11, 13, 14, 15, 28)",
+    "Lippincott's Illustrated Review: Virology – Harvey et al. (chapters 1–6)",
+    "Introduction to Fungi – Webster & Weber, 3rd edition (chapters 1, 6, 7, 8, 18)",
+    "Molecular Genetics of Bacteria (chapters 1–7)",
+    "Fundamental Molecular Biology – Lizabeth A. Allison (chapters 5–9, 14)",
+    "Lippincott's Illustrated Review: Immunology – Doan et al. (chapters 1–6)"
+   ],
    "courses": [
     {
      "name": "الكورس الأول – الأحياء المجهرية والوراثة الميكروبية",
@@ -963,6 +970,12 @@
    "source_pages": [
     21,
     22
+   ],
+   "attachments": [
+    {
+     "image_url": "images/qasim/qasim-microbiology-sources.jpg",
+     "title": "مصادر الامتحان التنافسي للماجستير – قسم التقانات الأحيائية التطبيقية / أحياء مجهرية – جامعة القاسم الخضراء"
+    }
    ]
   },
   {
