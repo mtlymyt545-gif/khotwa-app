@@ -1499,15 +1499,12 @@
    "seats_private": null,
    "seats_note": null,
    "subjects": [
-    "البكتريا",
-    "الفيروسات",
-    "الفطريات",
-    "الطفيليات",
-    "الأحياء الجزيئي",
-    "المناعة",
-    "الفسلجة",
-    "الأنسجة",
-    "التحليلات المرضية"
+    "Pathological Analysis",
+    "Histology",
+    "Physiology",
+    "Microbiology",
+    "Molecular Biology",
+    "Immunology"
    ],
    "sources": [],
    "courses": [
@@ -1526,6 +1523,12 @@
    "status": "معتمدة",
    "source_pages": [
     37
+   ],
+   "attachments": [
+    {
+     "image_url": "images/dhiqar/dhiqar-science-pathological.jpg",
+     "title": "مواد الامتحان التنافسي للماجستير 2026–2027 – قسم التحليلات المرضية / كلية العلوم جامعة ذي قار"
+    }
    ]
   },
   {
@@ -1544,13 +1547,16 @@
    "seats_private": null,
    "seats_note": null,
    "subjects": [
-    "البكتريا",
-    "الفيروسات",
-    "الفطريات",
-    "الطفيليات",
-    "المناعة"
+    "Medical Bacteriology",
+    "Medical Virology",
+    "Medical Mycology",
+    "Medical Parasitology",
+    "Immunology"
    ],
-   "sources": [],
+   "sources": [
+    "Medical Microbiology (textbook) 26th edition – Jawetz, Melnick and Adelberg",
+    "Immunology – David Male, Jonathan Brostoff, Ivan Roitt"
+   ],
    "courses": [
     {
      "name": "الكورس الأول – الأحياء المجهرية",
@@ -1567,6 +1573,16 @@
    "status": "معتمدة",
    "source_pages": [
     38
+   ],
+   "seats": {
+    "general": 4,
+    "private": 2
+   },
+   "attachments": [
+    {
+     "image_url": "images/dhiqar/dhiqar-medicine-microbiology.jpg",
+     "title": "مواد الامتحان التنافسي والخلفيات العلمية – كلية الطب جامعة ذي قار / الأحياء المجهرية الطبية"
+    }
    ]
   },
   {
